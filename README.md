@@ -2,7 +2,7 @@
 **`Desenvolvedor FullStack`**<br><br>
 Sou Guilherme Ayala Cysne, tenho 21 anos e estudo na Universidade Católica de Brasília, atualmente no 6 semestre cursando Engenharia de Software. Tenho interesse pela área de desenvolvimento web e busco melhorar dia após dia.
 
-- 🔭 Projeto atual: Uma Livraria
+- 🔭 Projeto atual: Sistema Administrativo Interno
 - 🌱 Aprendendo: ReactJS e Typescript 
 - 📫 Contatos: Gmail/LinkedIn
 
